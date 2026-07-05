@@ -1,0 +1,83 @@
+div.sidebar-backdrop(data-sidebar-close)
+
+aside.admin-sidebar#adminSidebar(aria-label="Main navigation")
+  .sidebar-header
+    a.brand-mark(href="index.html", aria-label="adminHMD dashboard")
+      .brand-icon
+        i.bi.bi-grid-1x2-fill(aria-hidden="true")
+      .brand-copy
+        .brand-title adminHMD
+        .brand-subtitle Admin Template
+
+  nav.sidebar-nav
+    a.nav-link.active(href="/", aria-current="page")
+      .nav-icon
+        i.bi.bi-speedometer2(aria-hidden="true")
+      .nav-text Dashboard
+
+    a.nav-link(href="/employees")
+      .nav-icon
+        i.bi.bi-people(aria-hidden="true")
+      .nav-text Employees
+
+    a.nav-link(href="add-user.html")
+      .nav-icon
+        i.bi.bi-person-plus(aria-hidden="true")
+      .nav-text Assets
+
+    a.nav-link(href="profile.html")
+      .nav-icon
+        i.bi.bi-person-badge(aria-hidden="true")
+      .nav-text Categories
+
+    a.nav-link(href="charts.html")
+      .nav-icon
+        i.bi.bi-bar-chart-line(aria-hidden="true")
+      .nav-text Stocks
+
+    a.nav-link(href="tables.html")
+      .nav-icon
+        i.bi.bi-table(aria-hidden="true")
+      .nav-text Issue Assets
+
+    a.nav-link(href="forms.html")
+      .nav-icon
+        i.bi.bi-ui-checks-grid(aria-hidden="true")
+      .nav-text Scrap Assets
+
+    a.nav-link(href="components.html")
+      .nav-icon
+        i.bi.bi-grid-3x3-gap(aria-hidden="true")
+      .nav-text Assets History
+
+    a.nav-link(href="alerts.html")
+      .nav-icon
+        i.bi.bi-exclamation-triangle(aria-hidden="true")
+      .nav-text Alerts
+
+    a.nav-link(href="modals.html")
+      .nav-icon
+        i.bi.bi-window-stack(aria-hidden="true")
+      .nav-text Modals
+
+    a.nav-link(href="settings.html")
+      .nav-icon
+        i.bi.bi-gear(aria-hidden="true")
+      .nav-text Settings
+
+    a.nav-link(href="blank.html")
+      .nav-icon
+        i.bi.bi-file-earmark(aria-hidden="true")
+      .nav-text Blank Page
+
+  .sidebar-user
+    img.avatar-img.avatar-md.sidebar-user-avatar(
+      src="/assets/images/avatar/avatar.jpg"
+      alt="Admin Hasan"
+    )
+    strong Admin Hasan
+    small Active Workspace
+
+  .sidebar-footer
+    span.status-dot
+    span.sidebar-footer-text System running smoothly

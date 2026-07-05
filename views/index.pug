@@ -1,0 +1,218 @@
+ 
+include layouts/header
+
+body
+  div.admin-shell
+  
+    include layouts/sidebar
+
+    div.admin-main
+    
+      include layouts/navbar
+      
+      main.dashboard-content
+        div.container-fluid.px-3.px-lg-4.py-4
+          div.page-heading
+            div.page-heading-copy
+              span.page-icon
+                i.bi.bi-speedometer2(aria-hidden='true')
+              div
+                p.eyebrow.mb-1 Overview
+                h1.h3.mb-1 Dashboard
+                p.text-muted.mb-0 Monitor performance, sales, users, and support from one clean workspace.
+            div.heading-actions
+              button.btn.btn-outline-secondary.btn-sm(type='button')
+                i.bi.bi-download(aria-hidden='true')
+                | Export
+              button.btn.btn-primary.btn-sm(type='button')
+                i.bi.bi-file-earmark-plus(aria-hidden='true')
+                | Create Report
+          section.row.g-3.mt-1(aria-label='Dashboard metrics')
+            div.col-12.col-sm-6.col-xl-3
+              article.metric-card.metric-primary
+                div.metric-top
+                  span.metric-label Revenue
+                  span.metric-icon
+                    i.bi.bi-currency-dollar(aria-hidden='true')
+                div.metric-value $48,240
+                div.metric-meta
+                  span.text-success +12.5%
+                  span from last month
+            div.col-12.col-sm-6.col-xl-3
+              article.metric-card.metric-success
+                div.metric-top
+                  span.metric-label Orders
+                  span.metric-icon
+                    i.bi.bi-bag-check(aria-hidden='true')
+                div.metric-value 1,284
+                div.metric-meta
+                  span.text-success +8.2%
+                  span new orders
+            div.col-12.col-sm-6.col-xl-3
+              article.metric-card.metric-warning
+                div.metric-top
+                  span.metric-label Customers
+                  span.metric-icon
+                    i.bi.bi-people(aria-hidden='true')
+                div.metric-value 8,742
+                div.metric-meta
+                  span.text-success +5.1%
+                  span active users
+            div.col-12.col-sm-6.col-xl-3
+              article.metric-card.metric-danger
+                div.metric-top
+                  span.metric-label Tickets
+                  span.metric-icon
+                    i.bi.bi-life-preserver(aria-hidden='true')
+                div.metric-value 36
+                div.metric-meta
+                  span.text-danger 3 urgent
+                  span need review
+          section.row.g-3.mt-1
+            div.col-12.col-xl-8
+              div.panel
+                div.panel-header
+                  div
+                    h2.h5.mb-1.section-title
+                      i.bi.bi-graph-up-arrow(aria-hidden='true')
+                      span Sales Performance
+                    p.text-muted.mb-0 Monthly revenue compared with operational targets.
+                  a.btn.btn-light.btn-sm(href='charts.html') View Details
+                div.chart-bars(aria-label='Sales performance chart')
+                  div.chart-column.bar-42
+                    span
+                    small Jan
+                  div.chart-column.bar-58
+                    span
+                    small Feb
+                  div.chart-column.bar-51
+                    span
+                    small Mar
+                  div.chart-column.bar-72
+                    span
+                    small Apr
+                  div.chart-column.bar-66
+                    span
+                    small May
+                  div.chart-column.bar-83
+                    span
+                    small Jun
+            div.col-12.col-xl-4
+              div.panel.h-100
+                div.panel-header
+                  div
+                    h2.h5.mb-1.section-title
+                      i.bi.bi-activity(aria-hidden='true')
+                      span Team Activity
+                    p.text-muted.mb-0 Recent operational updates.
+                div.activity-list
+                  div.activity-item
+                    span.activity-dot.bg-primary
+                    div
+                      p.mb-1.fw-semibold New campaign launched
+                      p.text-muted.small.mb-0 Marketing team published the May offer.
+                  div.activity-item
+                    span.activity-dot.bg-success
+                    div
+                      p.mb-1.fw-semibold Payment batch cleared
+                      p.text-muted.small.mb-0 246 invoices were processed successfully.
+                  div.activity-item
+                    span.activity-dot.bg-warning
+                    div
+                      p.mb-1.fw-semibold Support queue rising
+                      p.text-muted.small.mb-0 Average first response time is 18 minutes.
+          section.panel.mt-3
+            div.panel-header
+              div
+                h2.h5.mb-1.section-title
+                  i.bi.bi-people(aria-hidden='true')
+                  span Recent Users
+                p.text-muted.mb-0 Latest account activity across the workspace.
+              a.btn.btn-outline-secondary.btn-sm(href='users.html') Manage Users
+            div.table-responsive
+              table.table.align-middle.mb-0
+                thead
+                  tr
+                    th(scope='col') User
+                    th(scope='col') Role
+                    th(scope='col') Team
+                    th(scope='col') Status
+                    th(scope='col') Joined
+                    th.text-end(scope='col') Action
+                tbody
+                  tr
+                    td
+                      div.d-flex.align-items-center.gap-2
+                        img.avatar-img.avatar-sm(src='../assets/images/avatar/avatar-1.jpg', alt='Sarah Ahmed')
+                        div
+                          p.fw-semibold.mb-0 Sarah Ahmed
+                          p.text-muted.small.mb-0 sarah@example.com
+                    td Admin
+                    td Operations
+                    td
+                      span.badge.text-bg-success Active
+                    td Jan 12, 2026
+                    td.text-end
+                      a.btn.btn-light.btn-sm(href='user-details.html') View
+                  tr
+                    td
+                      div.d-flex.align-items-center.gap-2
+                        img.avatar-img.avatar-sm(src='../assets/images/avatar/avatar-2.jpg', alt='Rafi Khan')
+                        div
+                          p.fw-semibold.mb-0 Rafi Khan
+                          p.text-muted.small.mb-0 rafi@example.com
+                    td Manager
+                    td Sales
+                    td
+                      span.badge.text-bg-success Active
+                    td Feb 03, 2026
+                    td.text-end
+                      a.btn.btn-light.btn-sm(href='user-details.html') View
+                  tr
+                    td
+                      div.d-flex.align-items-center.gap-2
+                        img.avatar-img.avatar-sm(src='../assets/images/avatar/avatar-3.jpg', alt='Nadia Islam')
+                        div
+                          p.fw-semibold.mb-0 Nadia Islam
+                          p.text-muted.small.mb-0 nadia@example.com
+                    td Editor
+                    td Content
+                    td
+                      span.badge.text-bg-warning Pending
+                    td Mar 18, 2026
+                    td.text-end
+                      a.btn.btn-light.btn-sm(href='user-details.html') View
+                  tr
+                    td
+                      div.d-flex.align-items-center.gap-2
+                        img.avatar-img.avatar-sm(src='../assets/images/avatar/avatar-4.jpg', alt='Mina Torres')
+                        div
+                          p.fw-semibold.mb-0 Mina Torres
+                          p.text-muted.small.mb-0 mina@example.com
+                    td Viewer
+                    td Finance
+                    td
+                      span.badge.text-bg-secondary Suspended
+                    td Apr 07, 2026
+                    td.text-end
+                      a.btn.btn-light.btn-sm(href='user-details.html') View
+                  tr
+                    td
+                      div.d-flex.align-items-center.gap-2
+                        img.avatar-img.avatar-sm(src='../assets/images/avatar/avatar-5.jpg', alt='Jon Oliver')
+                        div
+                          p.fw-semibold.mb-0 Jon Oliver
+                          p.text-muted.small.mb-0 jon@example.com
+                    td Analyst
+                    td Data
+                    td
+                      span.badge.text-bg-success Active
+                    td Apr 22, 2026
+                    td.text-end
+                      a.btn.btn-light.btn-sm(href='user-details.html') View
+
+
+                      
+  script(src='../assets/js/bootstrap.bundle.min.js')
+  script(src='../assets/js/main.js')
+

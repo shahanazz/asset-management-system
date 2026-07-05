@@ -1,0 +1,146 @@
+extends layouts/layout 
+
+
+block content
+  main.dashboard-content
+    .container-fluid.px-3.px-lg-4.py-4
+
+    .page-heading
+      .page-heading-copy
+        span.page-icon
+          i.bi.bi-people(aria-hidden="true")
+        div
+          p.eyebrow.mb-1 Management
+          h1.h3.mb-1 Employee
+          p.text-muted.mb-0 Review accounts, roles, account status, and team ownership.
+
+      .heading-actions
+        a.btn.btn-outline-secondary.btn-sm(href="tables.html")
+          i.bi.bi-download(aria-hidden="true")
+          |  Export
+        a.btn.btn-primary.btn-sm(href="add-user.html")
+          i.bi.bi-person-plus(aria-hidden="true")
+          |  Add Employee
+
+    section.row.g-3.mt-1(aria-label="User summary")
+      .col-12.col-sm-6.col-xl-3
+        article.metric-card.metric-primary
+          .metric-top
+            span.metric-label Total Employees
+            span.metric-icon
+              i.bi.bi-people(aria-hidden="true")
+          .metric-value 8,742
+          .metric-meta
+            span.text-success +5.1%
+            span this month
+
+      .col-12.col-sm-6.col-xl-3
+        article.metric-card.metric-success
+          .metric-top
+            span.metric-label Active
+            span.metric-icon
+              i.bi.bi-check2-circle(aria-hidden="true")
+          .metric-value 7,980
+          .metric-meta
+            span.text-success 91%
+            span healthy accounts
+
+      .col-12.col-sm-6.col-xl-3
+        article.metric-card.metric-warning
+          .metric-top
+            span.metric-label Pending
+            span.metric-icon
+              i.bi.bi-hourglass-split(aria-hidden="true")
+          .metric-value 184
+          .metric-meta
+            span.text-warning 12
+            span need approval
+
+      .col-12.col-sm-6.col-xl-3
+        article.metric-card.metric-danger
+          .metric-top
+            span.metric-label Suspended
+            span.metric-icon
+              i.bi.bi-slash-circle(aria-hidden="true")
+          .metric-value 38
+          .metric-meta
+            span.text-danger 4
+            span flagged today
+
+    section.panel.mt-3
+      .panel-header
+        div
+          h2.h5.mb-1.section-title
+            i.bi.bi-table(aria-hidden="true")
+            span Employee List
+          p.text-muted.mb-0 Search, review, and manage team member accounts.
+
+        .d-flex.flex-wrap.gap-2
+          input.form-control.form-control-sm.table-search(
+            type="search"
+            placeholder="Search users"
+            aria-label="Search users"
+          )
+          a.btn.btn-primary.btn-sm(href="add-user.html")
+            i.bi.bi-person-plus(aria-hidden="true")
+            |  Add User
+
+      .table-responsive
+        table.table.align-middle.mb-0#usersTable
+          thead
+            tr
+              th User
+              th Role
+              th Team
+              th Status
+              th Joined
+              th.text-end Action
+
+          tbody
+            tr
+              td
+                .d-flex.align-items-center.gap-2
+                  img.avatar-img.avatar-sm(
+                    src="/assets/images/avatar/avatar-1.jpg"
+                    alt="Sarah Ahmed"
+                  )
+                  div
+                    p.fw-semibold.mb-0 Sarah Ahmed
+                    p.text-muted.small.mb-0 sarah@example.com
+              td Admin
+              td Operations
+              td
+                span.badge.text-bg-success Active
+              td Jan 12, 2026
+              td.text-end
+                a.btn.btn-light.btn-sm(href="user-details.html") View
+
+            tr
+              td
+                .d-flex.align-items-center.gap-2
+                  img.avatar-img.avatar-sm(
+                    src="/assets/images/avatar/avatar-2.jpg"
+                    alt="Rafi Khan"
+                  )
+                  div
+                    p.fw-semibold.mb-0 Rafi Khan
+                    p.text-muted.small.mb-0 rafi@example.com
+              td Manager
+              td Sales
+              td
+                span.badge.text-bg-success Active
+              td Feb 03, 2026
+              td.text-end
+                a.btn.btn-light.btn-sm(href="user-details.html") View
+
+      .d-flex.flex-column.flex-sm-row.align-items-sm-center.justify-content-between.gap-3.mt-3
+        p.text-muted.small.mb-0 Showing 1 to 2 of 2 users
+
+        nav(aria-label="Users pagination")
+          ul.pagination.pagination-sm.mb-0
+            li.page-item.disabled
+              a.page-link(href="#") Previous
+            li.page-item.active
+              a.page-link(href="#") 1
+            li.page-item.disabled
+              a.page-link(href="#") Next

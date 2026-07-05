@@ -1,0 +1,18 @@
+doctype html
+html(lang="en")
+  head
+    include header
+
+  body
+    .admin-shell
+      include sidebar
+
+      .admin-main
+        include navbar
+
+        block content
+
+        include footer
+
+    script(src="/assets/js/bootstrap.bundle.min.js")
+    script(src="/assets/js/main.js")

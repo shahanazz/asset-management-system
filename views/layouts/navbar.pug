@@ -1,0 +1,78 @@
+nav.navbar.admin-navbar.navbar-expand.bg-white
+  .container-fluid.px-3.px-lg-4
+    button.sidebar-toggle(
+      type="button"
+      data-sidebar-toggle
+      aria-controls="adminSidebar"
+      aria-expanded="true"
+      aria-label="Toggle sidebar"
+    )
+      span
+      span
+      span
+
+    form.d-none.d-md-flex.ms-3.flex-grow-1(role="search")
+      input.form-control.search-input(
+        type="search"
+        placeholder="Search users, orders, reports"
+        aria-label="Search"
+      )
+
+    .navbar-actions.ms-auto
+      button.icon-button.theme-toggle(
+        type="button"
+        data-theme-toggle
+        aria-label="Switch color theme"
+        title="Switch color theme"
+      )
+        i.bi.bi-moon-stars(data-theme-icon aria-hidden="true")
+
+      .dropdown
+        button.icon-button(
+          type="button"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+          aria-label="Notifications"
+        )
+          span.notification-dot
+          i.bi.bi-bell(aria-hidden="true")
+
+        .dropdown-menu.dropdown-menu-end.notification-menu
+          .dropdown-header.fw-bold.text-body Notifications
+
+          a.dropdown-item(href="users.html")
+            span.notification-title New user registered
+            span.notification-time 4 minutes ago
+
+          a.dropdown-item(href="charts.html")
+            span.notification-title Revenue target reached
+            span.notification-time 32 minutes ago
+
+          a.dropdown-item(href="settings.html")
+            span.notification-title Security review completed
+            span.notification-time 1 hour ago
+
+      .dropdown
+        button.profile-button.dropdown-toggle(
+          type="button"
+          data-bs-toggle="dropdown"
+          aria-expanded="false"
+        )
+          img.avatar-img.avatar-sm(
+            src="/assets/images/avatar/avatar.jpg"
+            alt="Admin"
+          )
+          span.profile-name.d-none.d-sm-inline Admin 
+
+        ul.dropdown-menu.dropdown-menu-end
+          li
+            a.dropdown-item(href="profile.html") Profile
+
+          li
+            a.dropdown-item(href="settings.html") Account settings
+
+          li
+            hr.dropdown-divider
+
+          li
+            a.dropdown-item(href="login.html") Sign out
